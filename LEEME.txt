@@ -1,0 +1,4 @@
+Web de In Da Club (La Laguna) · YRY
+- La carta se cambia en app.js (CARTA): nombre, precio, descripción.
+- El horario en app.js (HORARIO) y el evento en EVENTO (se oculta solo al pasar la fecha).
+- Teléfono: escribirlo en TEL y aparecen los botones de llamar.

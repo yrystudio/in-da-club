@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>In Da Club · Pub &amp; Urban Food · La Laguna</title>
+<meta name="claude:search" content="Web de un pub con comida urbana: carta de hamburguesas, salchichas de metro, totopos, tapas, tablas, vinos y cócteles, horario de noche, mapa, botón para dejar reseña en Google y sección para celebrar fiestas. Estilo grafiti oscuro con rojo y amarillo. En cuatro idiomas.">
+<meta name="description" content="In Da Club, pub y comida urbana en La Laguna (Calle Dr. Antonio González, 11). Hamburguesas, salchichas de metro, totopos, tapas, tablas, vinos y cócteles. Abierto de martes a domingo de 19:00 a 03:30.">
+<meta name="theme-color" content="#0B0B0C">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; script-src 'self'; font-src 'self' https://fonts.gstatic.com; frame-src https://www.google.com https://maps.google.com; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="assets/icono.png">
+<link rel="apple-touch-icon" href="assets/icono.png">
+<meta property="og:title" content="In Da Club · Pub & Urban Food · La Laguna">
+<meta property="og:description" content="Hamburguesas, tapas, cócteles y buena música. De la cena a la fiesta sin moverte.">
+<meta property="og:image" content="assets/compartir.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sedgwick+Ave+Display&amp;family=Anton&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BarOrPub","name":"In Da Club / Pub & Food","servesCuisine":["Hamburguesas","Tapas","Comida urbana"],"address":{"@type":"PostalAddress","streetAddress":"Calle Dr. Antonio González, 11","postalCode":"38205","addressLocality":"San Cristóbal de La Laguna","addressRegion":"Santa Cruz de Tenerife","addressCountry":"ES"},"geo":{"@type":"GeoCoordinates","latitude":28.4836136,"longitude":-16.3151638},"sameAs":["https://www.instagram.com/indaclubpub/"]}</script>
+<script src="intro.js"></script>
+<style>
+:root{--bg:#0B0B0C;--bg2:#141416;--card:#18181B;--line:#2A2A2F;--tx:#F7F3EC;--mut:#B9B4AC;--dim:#85807A;--rojo:#FF3B30;--nar:#FF6A1F;--ama:#FFC93C;--grad:linear-gradient(90deg,#FF3B30,#FF6A1F 55%,#FFC93C)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.07;background-image:radial-gradient(#fff 1px,transparent 1.2px);background-size:4px 4px}
+main,header,footer,nav{position:relative;z-index:1}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+img{display:block;max-width:100%}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.ic{width:19px;height:19px;flex:none}
+.tag{font:400 1em/1 'Sedgwick Ave Display',cursive;letter-spacing:.01em}
+.tag .r{color:var(--rojo);-webkit-text-stroke:1px #000;text-shadow:3px 3px 0 #000,0 0 18px rgba(255,59,48,.45)}
+.tag .w{color:#fff;-webkit-text-stroke:1px #000;text-shadow:3px 3px 0 #000,0 0 18px rgba(255,201,60,.35)}
+
+/* cabecera */
+.top{position:sticky;top:0;z-index:30;background:rgba(11,11,12,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
+.brand{font-size:27px;white-space:nowrap}
+.nav{display:flex;gap:26px;font-size:14px;font-weight:600;color:var(--mut)}
+.nav a:hover{color:var(--tx)}
+.tr{display:flex;align-items:center;gap:10px}
+.rtop{display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 14px;border-radius:99px;background:var(--ama);color:#111;font-size:13px;font-weight:800;white-space:nowrap}
+.rtop svg{width:15px;height:15px}
+.langs{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.langs button{padding:6px 9px;font-size:12px;font-weight:700;color:var(--dim)}
+.langs button[aria-pressed=true]{background:var(--tx);color:#000}
+
+/* intro */
+.intro{position:fixed;inset:0;z-index:100;background:#0B0B0C;display:grid;place-items:center;animation:fuera .7s cubic-bezier(.7,0,.3,1) 2.2s forwards;pointer-events:none}
+.intro .tag{font-size:min(19vw,150px);text-align:center;line-height:.95}
+.intro .tag span{display:inline-block;animation:spray .55s cubic-bezier(.2,.9,.3,1.3) both}
+.intro .tag span:nth-child(2){animation-delay:.25s}.intro .tag span:nth-child(3){animation-delay:.5s}
+.intro small{display:block;text-align:center;font:400 22px/1 Anton,sans-serif;letter-spacing:.3em;color:var(--ama);margin-top:16px;animation:aparece .5s ease 1.05s both}
+.ya-visto .intro{display:none}
+@keyframes spray{0%{opacity:0;transform:scale(1.6) rotate(-6deg);filter:blur(10px)}100%{opacity:1;transform:none;filter:none}}
+@keyframes aparece{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes fuera{to{opacity:0;visibility:hidden}}
+
+/* portada */
+.hero{position:relative;padding:56px 0 64px;overflow:hidden;text-align:center}
+.hero::before{content:"";position:absolute;left:-10%;right:-10%;top:30px;height:220px;background:linear-gradient(100deg,transparent 5%,rgba(255,59,48,.85) 6%,rgba(255,106,31,.75) 40%,transparent 41%),linear-gradient(80deg,transparent 52%,rgba(255,201,60,.55) 53%,rgba(255,106,31,.45) 78%,transparent 79%);filter:blur(1px);transform:skewY(-4deg);opacity:.55}
+.hero .tag{position:relative;font-size:clamp(70px,14vw,168px);line-height:.92}
+.hero .sub{position:relative;font:400 clamp(20px,3vw,30px)/1 Anton,sans-serif;letter-spacing:.26em;text-transform:uppercase;color:var(--ama);margin-top:18px}
+.hero p{position:relative;color:var(--mut);max-width:600px;margin:22px auto 0;font-size:17px}
+.actions{position:relative;display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:14px;font-weight:800;font-size:15px;border:2px solid var(--line);background:var(--bg2);transition:transform .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);border-color:var(--ama)}
+.btn-a{background:var(--grad);color:#111;border-color:transparent;box-shadow:4px 4px 0 #000}
+.estado{position:relative;display:inline-flex;align-items:center;gap:8px;margin-top:24px;font-size:14px;color:var(--mut);font-weight:600}
+.estado i{width:9px;height:9px;border-radius:50%;background:var(--dim)}
+.estado.abierto i{background:#3DDC84;box-shadow:0 0 0 4px rgba(61,220,132,.18)}
+
+/* secciones */
+section{padding:76px 0 0}
+.hd{text-align:center;margin-bottom:30px}
+.hd .k{font-size:clamp(30px,4vw,40px);display:block;margin-bottom:4px}
+.hd h2{font:400 clamp(40px,6vw,64px)/1 Anton,sans-serif;text-transform:uppercase;margin:0;letter-spacing:.02em}
+.hd p{color:var(--mut);margin:12px auto 0;max-width:560px}
+
+/* carta */
+.tabs{position:sticky;top:62px;z-index:20;background:rgba(11,11,12,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:11px 0;margin-bottom:22px;border-bottom:1px solid var(--line)}
+.tabs .in{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:0 20px;max-width:1140px;margin:0 auto}
+.tabs .in::-webkit-scrollbar{display:none}
+.tabs button{flex:none;padding:9px 15px;border-radius:99px;border:1px solid var(--line);font-size:14px;font-weight:700;color:var(--mut);white-space:nowrap}
+.tabs button[aria-pressed=true]{background:var(--ama);color:#111;border-color:var(--ama)}
+.grp{margin:0 0 10px;padding-top:8px}
+.grp>h3{display:flex;align-items:center;gap:14px;font:400 30px/1 Anton,sans-serif;text-transform:uppercase;letter-spacing:.03em;margin:26px 0 4px;color:var(--nar)}
+.grp>h3::after{content:"";flex:1;height:3px;background:var(--grad);border-radius:3px;opacity:.6}
+.grp>.sub{color:var(--dim);font-size:13.5px;margin:0 0 4px}
+.items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
+.it{display:flex;justify-content:space-between;gap:16px;padding:15px 0;border-bottom:1px dashed var(--line)}
+.it b{font-weight:800;font-size:16.5px;text-transform:uppercase;letter-spacing:.02em}
+.it p{margin:4px 0 0;color:var(--mut);font-size:14px;line-height:1.5}
+.pr{flex:none;text-align:right;white-space:nowrap;font:400 21px/1.1 Anton,sans-serif;color:var(--ama);letter-spacing:.02em}
+.pr small{display:block;font:600 11.5px Inter,sans-serif;color:var(--dim);letter-spacing:0;margin-top:3px}
+.pr.dos{display:grid;gap:6px}
+.nota{color:var(--dim);font-size:13px;text-align:center;margin-top:18px}
+
+/* fiestas */
+.fiesta{position:relative;overflow:hidden;border-radius:24px;padding:46px 26px;text-align:center;background:linear-gradient(120deg,#1B0D0B,#24120A 50%,#221B08);border:1px solid #3A2418}
+.fiesta::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;right:-120px;top:-160px;background:radial-gradient(closest-side,rgba(255,59,48,.35),transparent)}
+.fiesta>*{position:relative}
+.fiesta h2{font:400 clamp(34px,5vw,52px)/1.05 Anton,sans-serif;text-transform:uppercase;margin:6px 0 12px}
+.fiesta p{color:var(--mut);max-width:560px;margin:0 auto}
+.fiesta .k{font-size:34px}
+
+/* reseñas */
+.res{text-align:center;padding:44px 26px;border-radius:24px;background:var(--bg2);border:1px solid var(--line)}
+.res .stars{display:flex;justify-content:center;gap:6px;color:var(--ama);margin-bottom:14px}
+.res .stars svg{width:28px;height:28px}
+.res h2{font:400 clamp(32px,4.4vw,46px)/1.05 Anton,sans-serif;text-transform:uppercase;margin:0 0 10px}
+.res p{color:var(--mut);margin:0 auto 22px;max-width:520px}
+
+/* dónde */
+.donde{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:20px}
+.info{padding:28px;border-radius:24px;background:var(--bg2);border:1px solid var(--line)}
+.info h3{font:400 30px/1 Anton,sans-serif;text-transform:uppercase;margin:0 0 6px}
+.lin{display:flex;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);color:var(--mut)}
+.lin:last-of-type{border:0}
+.lin .ic{color:var(--nar);margin-top:3px}
+.lin b{color:var(--tx);font-weight:700;display:block}
+.hor{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:4px}
+.hor td{padding:3px 0}.hor td:last-child{text-align:right;color:var(--tx)}
+.hor tr.hoy td{color:var(--ama);font-weight:700}
+.info .actions{justify-content:flex-start;margin-top:16px}
+.mapa{border-radius:24px;overflow:hidden;border:1px solid var(--line);min-height:380px;background:var(--bg2)}
+.mapa iframe{width:100%;height:100%;min-height:380px;border:0;filter:invert(.9) hue-rotate(180deg) saturate(.5) brightness(.95)}
+
+footer{margin-top:90px;border-top:1px solid var(--line);padding:40px 0 110px;text-align:center;color:var(--dim);font-size:14px}
+footer .brand{font-size:34px}
+footer .soc{display:flex;justify-content:center;gap:12px;margin:16px 0}
+footer .soc a{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--line);color:var(--tx);font-weight:700}
+
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;grid-template-columns:repeat(3,1fr);background:#141416;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.barra a{display:flex;flex-direction:column;align-items:center;gap:3px;padding:10px 0 9px;font-size:12px;font-weight:700;color:var(--mut)}
+.barra a.m{background:var(--grad);color:#111}
+
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.on{opacity:1;transform:none}
+[hidden]{display:none!important}
+
+/* evento */
+#evento{padding-top:10px}
+.evc{display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap;padding:28px 30px;border-radius:24px;background:#111;border:2px solid var(--ama);box-shadow:6px 6px 0 var(--rojo)}
+.evc .k{font-size:30px}.evc h2{font:400 clamp(30px,4vw,44px)/1.05 Anton,sans-serif;text-transform:uppercase;margin:4px 0 6px}
+.ev-f{margin:0;color:var(--ama);font-weight:800}.ev-d{margin:6px 0 0;color:var(--mut);max-width:620px}
+@media(max-width:860px){.evc{flex-direction:column;align-items:flex-start}}
+@media(max-width:860px){
+ .nav{display:none}
+ .items{grid-template-columns:minmax(0,1fr)}
+ .donde{grid-template-columns:minmax(0,1fr)}
+ .barra{display:grid}
+ section{padding-top:60px}
+ .info .actions{justify-content:center}
+ .hero{padding-top:40px}
+}
+@media(max-width:400px){.rtop .l{display:none}.rtop{padding:0 11px}.langs button{padding:6px 7px}.brand{font-size:23px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+ <symbol id="i-map" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+ <symbol id="i-menu" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></g></symbol>
+ <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+ <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></symbol>
+ <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></g></symbol>
+ <symbol id="i-party" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l5-13 8 8z"/><path d="M14 4v2M19 9h2M17 6l1.5-1.5M12 8.5c1-1 1-2.5 0-3.5M15.5 12c1-1 2.5-1 3.5 0"/></g></symbol>
+</svg>
+
+<div class="intro" aria-hidden="true"><div><div class="tag"><span class="w">IN</span> <span class="w">DA</span> <span class="r">CLUB</span></div><small>PUB &amp; URBAN FOOD</small></div></div>
+
+<header class="top"><div class="wrap">
+ <a class="brand tag" href="#inicio"><span class="w">IN DA</span> <span class="r">CLUB</span></a>
+ <nav class="nav"><a href="#carta" data-i="nCarta">Carta</a><a href="#fiestas" data-i="nFiesta">Celebraciones</a><a href="#donde" data-i="nDonde">Dónde estamos</a></nav>
+ <div class="tr">
+  <a class="rtop" href="https://search.google.com/local/writereview?placeid=ChIJ4aBbLUTNQQwRV1SklHZotSw" target="_blank" rel="noopener" aria-label="Déjanos tu reseña en Google"><svg><use href="#i-star"/></svg><span class="l" data-i="rTop">Reseña</span></a>
+  <div class="langs" role="group" aria-label="Idioma"><button data-l="es" aria-pressed="true">ES</button><button data-l="en" aria-pressed="false">EN</button><button data-l="fr" aria-pressed="false">FR</button><button data-l="de" aria-pressed="false">DE</button></div>
+ </div>
+</div></header>
+
+<main id="inicio">
+<div class="hero"><div class="wrap">
+ <h1 class="tag"><span class="w">IN DA</span><br><span class="r">CLUB</span></h1>
+ <div class="sub">Pub &amp; Urban Food</div>
+ <p data-i="lead">Hamburguesas, salchichas de metro, tapas y cócteles con buena música. De la cena a la fiesta sin moverte de sitio, en pleno centro de La Laguna.</p>
+ <div class="actions">
+  <a class="btn btn-a" href="#carta"><svg class="ic"><use href="#i-menu"/></svg><span data-i="bCarta">Ver la carta</span></a>
+  <a class="btn tel" href="#" hidden><svg class="ic"><use href="#i-tel"/></svg><span class="num"></span></a>
+  <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=In%20Da%20Club%20Pub%20%26%20Food%20La%20Laguna&amp;query_place_id=ChIJ4aBbLUTNQQwRV1SklHZotSw" target="_blank" rel="noopener"><svg class="ic"><use href="#i-map"/></svg><span data-i="bLlegar">Cómo llegar</span></a>
+ </div>
+ <div class="estado" id="estado"><i></i><span></span></div>
+</div></div>
+
+<section id="evento" hidden><div class="wrap">
+ <div class="evc rv">
+  <div><span class="k tag"><span class="r" data-i="eK">próximo evento</span></span>
+  <h2 class="ev-t"></h2><p class="ev-f"></p><p class="ev-d"></p></div>
+  <a class="btn btn-a" href="https://entradas.tickety.es/events/fin-de-ano-in-da-club" target="_blank" rel="noopener"><svg class="ic"><use href="#i-party"/></svg><span data-i="eB">Comprar entradas</span></a>
+ </div>
+</div></section>
+
+<section id="carta">
+ <div class="wrap hd rv"><span class="k tag"><span class="r" data-i="cK">la carta</span></span><h2 data-i="cT">Comida y bebida</h2></div>
+ <div class="tabs"><div class="in" id="tabs"></div></div>
+ <div class="wrap" id="menu"></div>
+ <p class="wrap nota" data-i="nota">¿Alergias o intolerancias? Pregúntanos y te informamos de los alérgenos de cada plato.</p>
+</section>
+
+<section id="fiestas"><div class="wrap">
+ <div class="fiesta rv">
+  <span class="k tag"><span class="w" data-i="fK">¿celebras algo?</span></span>
+  <h2 data-i="fT">Cumpleaños, fiestas y grupos</h2>
+  <p data-i="fD">Cena, copas y música en el mismo sitio. Escríbenos por Instagram y te preparamos tu celebración.</p>
+  <div class="actions">
+   <a class="btn btn-a" href="https://ig.me/m/indaclubpub" target="_blank" rel="noopener"><svg class="ic"><use href="#i-ig"/></svg><span data-i="fB">Escríbenos por Instagram</span></a>
+   <a class="btn tel" href="#" hidden><svg class="ic"><use href="#i-tel"/></svg><span data-i="bLlamar">Llamar</span></a>
+  </div>
+ </div>
+</div></section>
+
+<section id="resenas"><div class="wrap">
+ <div class="res rv">
+  <div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+  <h2 data-i="rT">¿Te lo has pasado bien?</h2>
+  <p data-i="rD">Cuéntalo en Google: tu reseña nos ayuda muchísimo y solo te lleva un minuto.</p>
+  <div class="actions" style="margin-top:0">
+   <a class="btn btn-a" href="https://search.google.com/local/writereview?placeid=ChIJ4aBbLUTNQQwRV1SklHZotSw" target="_blank" rel="noopener"><svg class="ic"><use href="#i-star"/></svg><span data-i="rB">Escribir una reseña</span></a>
+   <a class="btn" href="https://search.google.com/local/reviews?placeid=ChIJ4aBbLUTNQQwRV1SklHZotSw" target="_blank" rel="noopener"><span data-i="rV">Ver las reseñas</span></a>
+  </div>
+ </div>
+</div></section>
+
+<section id="donde"><div class="wrap">
+ <div class="hd rv"><span class="k tag"><span class="r" data-i="dK">te esperamos</span></span><h2 data-i="dT">Dónde estamos</h2></div>
+ <div class="donde rv">
+  <div class="info">
+   <h3>In Da Club</h3>
+   <div class="lin"><svg class="ic"><use href="#i-map"/></svg><div><b>Calle Dr. Antonio González, 11</b>38205 La Laguna · Tenerife</div></div>
+   <div class="lin tel-l" hidden><svg class="ic"><use href="#i-tel"/></svg><div><b><a class="tel-n" href="#"></a></b></div></div>
+   <div class="lin"><svg class="ic"><use href="#i-clock"/></svg><div style="flex:1"><b data-i="hT">Horario</b><table class="hor" id="hor"></table></div></div>
+   <div class="actions">
+    <a class="btn btn-a" href="https://www.google.com/maps/search/?api=1&amp;query=In%20Da%20Club%20Pub%20%26%20Food%20La%20Laguna&amp;query_place_id=ChIJ4aBbLUTNQQwRV1SklHZotSw" target="_blank" rel="noopener"><svg class="ic"><use href="#i-map"/></svg><span data-i="bLlegar">Cómo llegar</span></a>
+    <a class="btn" href="https://www.instagram.com/indaclubpub/" target="_blank" rel="noopener"><svg class="ic"><use href="#i-ig"/></svg><span>@indaclubpub</span></a>
+   </div>
+  </div>
+  <div class="mapa"><iframe title="Mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=28.4836136,-16.3151638&amp;z=17&amp;output=embed"></iframe></div>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <span class="brand tag"><span class="w">IN DA</span> <span class="r">CLUB</span></span>
+ <div class="soc"><a href="https://www.instagram.com/indaclubpub/" target="_blank" rel="noopener"><svg class="ic"><use href="#i-ig"/></svg>@indaclubpub</a></div>
+ <div>In Da Club · Pub &amp; Urban Food · Calle Dr. Antonio González, 11 · La Laguna</div>
+ <div style="margin-top:6px">© <span id="y">2026</span></div>
+</div></footer>
+
+<nav class="barra" aria-label="Accesos rápidos">
+ <a href="https://search.google.com/local/writereview?placeid=ChIJ4aBbLUTNQQwRV1SklHZotSw" target="_blank" rel="noopener" class="b-res"><svg class="ic"><use href="#i-star"/></svg><span data-i="rTop">Reseña</span></a>
+ <a class="m" href="#carta"><svg class="ic"><use href="#i-menu"/></svg><span data-i="nCarta">Carta</span></a>
+ <a href="https://www.google.com/maps/search/?api=1&amp;query=In%20Da%20Club%20Pub%20%26%20Food%20La%20Laguna&amp;query_place_id=ChIJ4aBbLUTNQQwRV1SklHZotSw" target="_blank" rel="noopener"><svg class="ic"><use href="#i-map"/></svg><span data-i="bLlegar">Cómo llegar</span></a>
+</nav>
+
+<script src="app.js?v=1"></script>
+</body>
+</html>

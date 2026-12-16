@@ -1,4 +1,4 @@
-/* In Da Club · carta, idiomas, horario y evento.
+/* In Da Club · carta, idiomas y horario.
    Para cambiar un precio o un plato basta con editar CARTA (abajo).
    Teléfono: escribirlo en TEL (p. ej. '+34600000000') y aparecen solos los botones de llamar. */
 (function () {
@@ -10,12 +10,6 @@
   var HORARIO = {
     1: null, 2: ['19:00', '03:30'], 3: ['19:00', '03:30'], 4: ['19:00', '03:30'],
     5: ['19:00', '03:30'], 6: ['19:00', '03:30'], 0: ['19:00', '03:30']
-  };
-
-  /* ---------- EVENTO (se oculta solo cuando pasa la fecha de «hasta») ---------- */
-  var EVENTO = {
-    hasta: '2027-01-01T06:00:00Z',
-    url: 'https://entradas.tickety.es/events/fin-de-ano-in-da-club'
   };
 
   /* ---------- CARTA ----------
@@ -100,12 +94,6 @@
     de: { rTop: 'Bewerten', nCarta: 'Karte', nFiesta: 'Feiern', nDonde: 'Anfahrt', lead: 'Burger, Meterwürste, Tapas und Cocktails mit guter Musik. Vom Abendessen bis zur Party ohne Ortswechsel, mitten in La Laguna.', bCarta: 'Karte ansehen', bLlegar: 'Route', bLlamar: 'Anrufen', cK: 'die karte', cT: 'Essen & Trinken', nota: 'Allergien oder Unverträglichkeiten? Fragen Sie uns nach den Allergenen.', eK: 'nächstes event', eB: 'Tickets kaufen', fK: 'was zu feiern?', fT: 'Geburtstage, Partys & Gruppen', fD: 'Essen, Drinks und Musik an einem Ort. Schreib uns auf Instagram und wir organisieren deine Feier.', fB: 'Auf Instagram schreiben', rT: 'Hat es dir gefallen?', rD: 'Erzähl es auf Google: Deine Bewertung hilft uns sehr und dauert nur eine Minute.', rB: 'Bewertung schreiben', rV: 'Bewertungen lesen', dK: 'bis bald', dT: 'Anfahrt', hT: 'Öffnungszeiten', abierto: 'Jetzt geöffnet · bis ', cerrado: 'Jetzt geschlossen', abre: 'Öffnet ', hoy: 'heute um ', dia: ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'], closed: 'Geschlossen' }
   };
   var ES = { abierto: 'Abierto ahora · hasta las ', cerrado: 'Cerrado ahora', abre: 'Abre ', hoy: 'hoy a las ', dia: ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'], closed: 'Cerrado' };
-  var EV = {
-    es: { t: 'Fin de año en In Da Club', f: 'Viernes 1 de enero · de 01:00 a 06:00', d: 'DJ set de Airam Tejera y Fran Valentín. Entrada 20 € con dos copas incluidas. Solo mayores de 18 años.' },
-    en: { t: 'New Year’s Eve at In Da Club', f: 'Friday 1 January · 01:00 to 06:00', d: 'DJ set by Airam Tejera and Fran Valentín. Entry €20 with two drinks included. Over-18s only.' },
-    fr: { t: 'Nouvel An à In Da Club', f: 'Vendredi 1er janvier · de 01:00 à 06:00', d: 'DJ set d’Airam Tejera et Fran Valentín. Entrée 20 € avec deux verres. Réservé aux plus de 18 ans.' },
-    de: { t: 'Silvester im In Da Club', f: 'Freitag, 1. Januar · 01:00 bis 06:00', d: 'DJ-Set von Airam Tejera und Fran Valentín. Eintritt 20 € inkl. zwei Drinks. Nur ab 18.' }
-  };
   var LANGS = ['es', 'en', 'fr', 'de'];
 
   var $ = function (s) { return document.querySelector(s); };
@@ -148,13 +136,6 @@
     }).join('');
   }
 
-  function evento() {
-    var box = $('#evento'); if (!box) return;
-    if (!EVENTO.url || new Date() > new Date(EVENTO.hasta)) { box.hidden = true; return; }
-    var e = EV[L]; box.hidden = false;
-    box.querySelector('.ev-t').textContent = e.t; box.querySelector('.ev-f').textContent = e.f; box.querySelector('.ev-d').textContent = e.d;
-  }
-
   var mins = function (s) { var p = s.split(':'); return +p[0] * 60 + +p[1]; };
   function horario() {
     var now = new Date(), d = now.getDay(), m = now.getHours() * 60 + now.getMinutes(), orden = [1, 2, 3, 4, 5, 6, 0];
@@ -181,7 +162,7 @@
     var l = $('.tel-l'); if (l) { l.hidden = false; var n2 = l.querySelector('.tel-n'); n2.href = 'tel:' + TEL; n2.textContent = bonito; }
   }
 
-  function todo() { textos(); carta(); evento(); horario(); }
+  function todo() { textos(); carta(); horario(); }
   todo(); telefono();
   setInterval(horario, 60000);
 

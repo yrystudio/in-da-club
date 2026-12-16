@@ -138,12 +138,33 @@ footer .soc a{display:inline-flex;align-items:center;gap:8px;height:44px;padding
 .rv.on{opacity:1;transform:none}
 [hidden]{display:none!important}
 
-/* evento */
-#evento{padding-top:10px}
-.evc{display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap;padding:28px 30px;border-radius:24px;background:#0E0E0F;border:2px solid var(--oro);box-shadow:6px 6px 0 var(--rojo)}
-.evc .k{font-size:30px}.evc h2{font:400 clamp(30px,4vw,44px)/1.05 Anton,sans-serif;text-transform:uppercase;margin:4px 0 6px}
-.ev-f{margin:0;color:var(--ama);font-weight:800}.ev-d{margin:6px 0 0;color:var(--mut);max-width:620px}
-@media(max-width:860px){.evc{flex-direction:column;align-items:flex-start}}
+/* ===== Estética callejera ===== */
+body{background:radial-gradient(1200px 600px at 85% -10%,rgba(229,20,27,.16),transparent 60%),radial-gradient(900px 500px at -10% 40%,rgba(242,118,28,.09),transparent 60%),radial-gradient(900px 600px at 110% 80%,rgba(246,194,26,.07),transparent 60%),#000;background-attachment:fixed}
+.drip{display:block;width:100%;height:clamp(40px,6vw,90px);margin-top:-1px;filter:drop-shadow(0 6px 10px rgba(229,20,27,.25))}
+.hero{padding-bottom:40px}
+.hero .sub{display:inline-block;background:#000;padding:6px 14px;border:2px solid var(--oro);transform:rotate(-2deg);box-shadow:4px 4px 0 var(--rojo)}
+.hd h2{color:#FFF3D6;text-shadow:4px 4px 0 var(--rojo)}
+.hd .k{transform:rotate(-3deg);display:inline-block}
+.tabs button{border:2px solid #2E2A24;background:#0E0E0F;border-radius:10px}
+.tabs button[aria-pressed=true]{background:var(--ama);color:#000;border-color:#000;box-shadow:3px 3px 0 var(--rojo);transform:rotate(-2deg)}
+.grp>h3{font-size:34px;margin:34px 0 14px}
+.grp>h3::after{height:10px;border-radius:6px;background:linear-gradient(90deg,rgba(229,20,27,.9),rgba(242,118,28,.6) 60%,transparent);clip-path:polygon(0 30%,4% 0,30% 25%,60% 5%,100% 40%,100% 70%,70% 100%,35% 75%,8% 100%,0 70%);opacity:.85}
+.items{gap:14px}
+.it{background:linear-gradient(180deg,#121213,#0C0C0D);border:1px solid #26221C;border-radius:16px;padding:16px 16px 16px 18px;position:relative;transition:transform .25s,border-color .25s}
+.it::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:3px;border-radius:3px;background:var(--grad)}
+.it:hover{transform:translateY(-2px);border-color:#4A3A22}
+.it b{font-size:16px}
+.pr{align-self:flex-start;background:var(--ama);color:#000;font-size:19px;padding:6px 10px 5px;border-radius:8px;transform:rotate(3deg);box-shadow:3px 3px 0 #000,3px 3px 0 1.5px var(--rojo)}
+.pr small{color:#5A4300}
+.pr.dos{background:none;box-shadow:none;transform:none;padding:0;gap:8px}
+.pr.dos>span{display:block;background:var(--ama);color:#000;padding:5px 9px 4px;border-radius:8px;transform:rotate(2deg);box-shadow:3px 3px 0 #000}
+.pr.dos>span:nth-child(2){transform:rotate(-2deg);background:#FFD95A}
+.grp>.sub{display:inline-block;background:#1A1408;border:1px dashed var(--oro);color:var(--ama);padding:6px 12px;border-radius:8px;margin:-4px 0 14px;font-weight:600}
+.fiesta{background:radial-gradient(500px 300px at 15% 20%,rgba(229,20,27,.35),transparent 70%),radial-gradient(500px 300px at 90% 90%,rgba(246,194,26,.18),transparent 70%),#0B0B0C;border:2px solid var(--oro);box-shadow:8px 8px 0 var(--rojo);overflow:visible}
+.fiesta::before{display:none}
+.fiesta::after{content:"";position:absolute;width:120px;height:28px;background:rgba(246,226,170,.75);top:-13px;left:50%;transform:translateX(-50%) rotate(-3deg);box-shadow:0 2px 6px rgba(0,0,0,.4)}
+.fiesta h2{color:#FFF3D6;text-shadow:4px 4px 0 var(--rojo)}
+.info{border:2px solid #26221C}
 @media(max-width:860px){
  .nav{display:none}
  .items{grid-template-columns:minmax(0,1fr)}
@@ -192,13 +213,7 @@ footer .soc a{display:inline-flex;align-items:center;gap:8px;height:44px;padding
  <div class="estado" id="estado"><i></i><span></span></div>
 </div></div>
 
-<section id="evento" hidden><div class="wrap">
- <div class="evc rv">
-  <div><span class="k tag"><span class="r" data-i="eK">próximo evento</span></span>
-  <h2 class="ev-t"></h2><p class="ev-f"></p><p class="ev-d"></p></div>
-  <a class="btn btn-a" href="https://entradas.tickety.es/events/fin-de-ano-in-da-club" target="_blank" rel="noopener"><svg class="ic"><use href="#i-party"/></svg><span data-i="eB">Comprar entradas</span></a>
- </div>
-</div></section>
+<svg class="drip" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="dg" x1="0" x2="1"><stop offset="0" stop-color="#E5141B"/><stop offset=".6" stop-color="#F2761C"/><stop offset="1" stop-color="#F6C21A"/></linearGradient></defs><path fill="url(#dg)" d="M0 0h1200v18c-18 0-22 6-24 18-2 14-12 16-14 0-2-12-12-14-30-12-16 2-20 8-22 30-2 26-16 26-17 0-1-20-8-28-30-26-30 2-36 4-38 14-2 9-10 9-11 0-2-12-24-10-60-10-30 0-38 6-40 22-2 34-18 34-19 0-1-16-10-22-40-22-26 0-34 8-36 16-2 7-9 7-10 0-2-10-20-14-56-14-24 0-30 8-31 26-2 22-15 22-16 0-1-18-12-26-42-26-28 0-36 6-38 12-2 6-8 6-9 0-2-8-18-12-48-12-22 0-30 10-32 34-2 30-16 30-17 0-1-24-10-34-36-34-24 0-30 6-32 14-1 6-7 6-8 0-2-8-14-14-44-14-30 0-38 8-40 20-1 10-10 10-11 0-1-12-12-20-40-20-22 0-30 12-32 40-2 36-17 36-18 0-1-28-12-40-38-40-30 0-38 8-40 18-2 9-9 9-10 0-2-10-16-18-50-18-26 0-32 8-34 22-2 18-14 18-15 0-2-14-12-22-38-22C10 18 4 18 0 18z"/></svg>
 
 <section id="carta">
  <div class="wrap hd rv"><span class="k tag"><span class="r" data-i="cK">la carta</span></span><h2 data-i="cT">Comida y bebida</h2></div>
@@ -215,18 +230,6 @@ footer .soc a{display:inline-flex;align-items:center;gap:8px;height:44px;padding
   <div class="actions">
    <a class="btn btn-a" href="https://ig.me/m/indaclubpub" target="_blank" rel="noopener"><svg class="ic"><use href="#i-ig"/></svg><span data-i="fB">Escríbenos por Instagram</span></a>
    <a class="btn tel" href="#" hidden><svg class="ic"><use href="#i-tel"/></svg><span data-i="bLlamar">Llamar</span></a>
-  </div>
- </div>
-</div></section>
-
-<section id="resenas"><div class="wrap">
- <div class="res rv">
-  <div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
-  <h2 data-i="rT">¿Te lo has pasado bien?</h2>
-  <p data-i="rD">Cuéntalo en Google: tu reseña nos ayuda muchísimo y solo te lleva un minuto.</p>
-  <div class="actions" style="margin-top:0">
-   <a class="btn btn-a" href="https://search.google.com/local/writereview?placeid=ChIJ4aBbLUTNQQwRV1SklHZotSw" target="_blank" rel="noopener"><svg class="ic"><use href="#i-star"/></svg><span data-i="rB">Escribir una reseña</span></a>
-   <a class="btn" href="https://search.google.com/local/reviews?placeid=ChIJ4aBbLUTNQQwRV1SklHZotSw" target="_blank" rel="noopener"><span data-i="rV">Ver las reseñas</span></a>
   </div>
  </div>
 </div></section>
@@ -262,6 +265,6 @@ footer .soc a{display:inline-flex;align-items:center;gap:8px;height:44px;padding
  <a href="https://www.google.com/maps/search/?api=1&amp;query=In%20Da%20Club%20Pub%20%26%20Food%20La%20Laguna&amp;query_place_id=ChIJ4aBbLUTNQQwRV1SklHZotSw" target="_blank" rel="noopener"><svg class="ic"><use href="#i-map"/></svg><span data-i="bLlegar">Cómo llegar</span></a>
 </nav>
 
-<script src="app.js?v=1"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>
